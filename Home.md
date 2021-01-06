@@ -4,5 +4,5 @@
 تو گوگل هم چیزای خوب پیدا میشه.
 </p>
 <img src="https://www.uml-diagrams.org/examples/activity-examples-online-shopping.png">
-<img src"https://www.researchgate.net/publication/277917508/figure/fig1/AS:670034716270597@1536760133213/An-activity-diagram-for-Customer-does-Online-Shopping.png">
+
 
